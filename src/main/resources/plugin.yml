@@ -1,0 +1,5 @@
+name: DeathSigns
+version: '1.0'
+main: com.redish2098.deathSigns.DeathSigns
+api-version: '1.21'
+authors: [ redish2098 ]

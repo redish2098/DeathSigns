@@ -1,0 +1,8 @@
+allowed-worlds: #list of worlds that deathsigns will work in
+  - world
+  - world_nether
+  - world_the_end
+expire-time: 3h #time before death sign is deleted e.g. "5h 7m 5s"
+protection-time: 1h #time before anyone can pick up the sign e.g. "3h 5m 2s"
+drop-xp: true #whether deathsigns should give xp or not
+countdown-while-offline: true #if true signs can timeout and be removed whilst offline, if false timer will stop
